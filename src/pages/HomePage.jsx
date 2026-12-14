@@ -121,7 +121,7 @@ const HomePage = () => {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                 <img
-                  src="/Perfil.png"
+                  src="Perfil.png"
                   alt="Lautaro Montenegro"
                   className="w-full h-auto object-cover"
                   onError={(e) => { e.target.src = 'https://via.placeholder.com/400x500/1e3a5f/06b6d4?text=LM'; }}
