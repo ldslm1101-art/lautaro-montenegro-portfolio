@@ -12,7 +12,10 @@ import {
   GraduationCap,
   Server,
   Globe,
-  Zap
+  Zap,
+  Award,
+  FileText,
+  Download
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
@@ -209,6 +212,62 @@ const HomePage = () => {
               </div>
               <p className="text-gray-600">Completado 2018-2022 — Mendoza, Argentina</p>
               <span className="inline-block mt-3 px-3 py-1 bg-emerald-100 text-emerald-700 rounded-full text-sm font-medium">Finalizado</span>
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Certifications Section */}
+      <section id="certifications" className="py-20 bg-white">
+        <div className="container mx-auto px-6 text-center">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-amber-600 to-amber-800 bg-clip-text text-transparent">
+            Certificaciones
+          </h2>
+          <div className="w-24 h-1 bg-gradient-to-r from-amber-600 to-amber-800 mx-auto mb-12"></div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <motion.div
+              whileHover={{ scale: 1.02 }}
+              className="bg-white rounded-xl shadow-lg p-8 border border-gray-100 text-left border-amber-200"
+            >
+              <div className="flex items-center gap-4 mb-4">
+                <div className="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center">
+                  <Award className="w-6 h-6 text-amber-600" />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-900">Programación en Python</h3>
+                  <p className="text-amber-600 font-medium">Certificado de finalización</p>
+                </div>
+              </div>
+              <p className="text-gray-600 mb-6">Fundamentos de programación, estructuras de datos, POO, módulos y librerías estándar. Aplicación práctica en desarrollo de scripts y automatización.</p>
+              <div className="flex flex-wrap gap-2 mb-4">
+                <span className="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-sm font-medium">Python</span>
+                <span className="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-sm font-medium">POO</span>
+                <span className="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-sm font-medium">Algoritmos</span>
+              </div>
+              <a
+                href="/certificado-python.pdf"
+                download="Certificado-Python-Lautaro-Montenegro.pdf"
+                className="inline-flex items-center gap-2 px-4 py-2 bg-amber-600 text-white rounded-lg font-medium hover:bg-amber-700 transition-colors"
+              >
+                <Download className="w-4 h-4" />
+                Descargar certificado (PDF)
+              </a>
+            </motion.div>
+            {/* Espacio para futuras certificaciones */}
+            <motion.div
+              whileHover={{ scale: 1.02 }}
+              className="bg-white rounded-xl shadow-lg p-8 border border-gray-100 text-left border-dashed border-gray-300"
+            >
+              <div className="flex items-center gap-4 mb-4">
+                <div className="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center">
+                  <Award className="w-6 h-6 text-gray-400" />
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-400">Próxima certificación</h3>
+                  <p className="text-gray-400 font-medium">En progreso...</p>
+                </div>
+              </div>
+              <p className="text-gray-500">Mantené esta sección actualizada agregando nuevos logros a medida que los completes.</p>
             </motion.div>
           </div>
         </div>
