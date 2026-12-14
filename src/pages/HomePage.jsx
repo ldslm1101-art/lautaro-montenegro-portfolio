@@ -285,11 +285,11 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* Soft Skills Section */}
-      <section id="soft-skills" className="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
+      {/* Competencias Transversales Section */}
+      <section id="competencias" className="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
         <div className="container mx-auto px-6 text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-purple-600 to-purple-800 bg-clip-text text-transparent">
-            Habilidades Blandas
+            Competencias Transversales
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-purple-800 mx-auto mb-12"></div>
           <div className="flex flex-wrap justify-center gap-3 max-w-4xl mx-auto">
