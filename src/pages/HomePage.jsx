@@ -224,7 +224,7 @@ const HomePage = () => {
             Certificaciones
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-amber-600 to-amber-800 mx-auto mb-12"></div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="max-w-xl mx-auto">
             <motion.div
               whileHover={{ scale: 1.02 }}
               className="bg-white rounded-xl shadow-lg p-8 border border-gray-100 text-left border-amber-200"
@@ -252,22 +252,6 @@ const HomePage = () => {
                 <Download className="w-4 h-4" />
                 Descargar certificado (PDF)
               </a>
-            </motion.div>
-            {/* Espacio para futuras certificaciones */}
-            <motion.div
-              whileHover={{ scale: 1.02 }}
-              className="bg-white rounded-xl shadow-lg p-8 border border-gray-100 text-left border-dashed border-gray-300"
-            >
-              <div className="flex items-center gap-4 mb-4">
-                <div className="w-12 h-12 bg-gray-100 rounded-xl flex items-center justify-center">
-                  <Award className="w-6 h-6 text-gray-400" />
-                </div>
-                <div>
-                  <h3 className="text-xl font-bold text-gray-400">Próxima certificación</h3>
-                  <p className="text-gray-400 font-medium">En progreso...</p>
-                </div>
-              </div>
-              <p className="text-gray-500">Mantené esta sección actualizada agregando nuevos logros a medida que los completes.</p>
             </motion.div>
           </div>
         </div>
